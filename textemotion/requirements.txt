@@ -1,0 +1,21 @@
+# ── Your original requirements ──────────────────────────────
+torch>=2.0.0
+transformers>=4.30.0
+streamlit>=1.30.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+tqdm>=4.65.0
+Pillow>=10.0.0
+pickle5; python_version < "3.8"
+
+# ── NEW: Audio emotion ──────────────────────────────────────
+librosa>=0.10.0          # audio feature extraction (MFCC, pitch, tempo, ZCR)
+soundfile>=0.12.1        # read/write audio files
+speechbrain>=1.0.0       # WAV2Vec2 emotion model (downloads ~300MB on first run)
+torchaudio>=2.0.0        # required by SpeechBrain
+
+# ── NEW: Video / Image emotion ──────────────────────────────
+opencv-python>=4.8.0     # video frame sampling + Haar face detection
+deepface>=0.0.90         # facial emotion analysis (FER+ backend)
+tf-keras>=2.15.0         # DeepFace backend dependency
